@@ -1,32 +1,34 @@
 <mat-toolbar>
-    <button *ngIf="config.hasBackButton" mat-icon-button class="" aria-label="Back button" (click)="onClickBack()">
-        <mat-icon>arrow_back</mat-icon>
+  @if (config.hasBackButton) {
+    <button mat-icon-button class="" aria-label="Back button" (click)="onClickBack()">
+      <mat-icon>arrow_back</mat-icon>
     </button>
-    <span>{{component.title}}</span>
-    <span class="topbar-spacer"></span>
-    <button mat-icon-button class="favorite-icon" aria-label="Save component" (click)="onClickSave()">
-      <mat-icon>save</mat-icon>
-    </button>
+  }
+  <span>{{component.title}}</span>
+  <span class="topbar-spacer"></span>
+  <button mat-icon-button class="favorite-icon" aria-label="Save component" (click)="onClickSave()">
+    <mat-icon>save</mat-icon>
+  </button>
 </mat-toolbar>
 <div class="container">
-    <mat-tab-group>
-        <mat-tab label="HTML">
-            <div class="container">
-                <ngx-monaco-editor [options]="htmlEditor" [(ngModel)]="component.html"></ngx-monaco-editor>
-            </div>
-            
-        </mat-tab>
-        <mat-tab label="CSS">
-            <div class="container">
-                <ngx-monaco-editor [options]="cssEditor"></ngx-monaco-editor>    
-            </div>
-            
-        </mat-tab>
-        <mat-tab label="JS">
-            <div class="container">
-                <ngx-monaco-editor [options]="jsEditor"></ngx-monaco-editor>    
-            </div>
-            
-        </mat-tab>
-      </mat-tab-group>
+  <mat-tab-group>
+    <mat-tab label="HTML">
+      <div class="container">
+        <ngx-monaco-editor [options]="htmlEditor" [(ngModel)]="component.html"></ngx-monaco-editor>
+      </div>
+
+    </mat-tab>
+    <mat-tab label="CSS">
+      <div class="container">
+        <ngx-monaco-editor [options]="cssEditor"></ngx-monaco-editor>
+      </div>
+
+    </mat-tab>
+    <mat-tab label="JS">
+      <div class="container">
+        <ngx-monaco-editor [options]="jsEditor"></ngx-monaco-editor>
+      </div>
+
+    </mat-tab>
+  </mat-tab-group>
 </div>

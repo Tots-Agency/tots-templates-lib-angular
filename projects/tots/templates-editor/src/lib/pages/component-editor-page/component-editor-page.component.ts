@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { TotsComponent, TotsComponentService, TotsTemplatesService } from '@tots/templates-core';
 import { TotsComponentEditorPageConfig } from '../../entities/tots_component_editor_page_config';
@@ -6,9 +6,11 @@ import { switchMap, tap } from 'rxjs';
 import { Params } from '@angular/router';
 
 @Component({
-  selector: 'tots-component-editor-page',
-  templateUrl: './component-editor-page.component.html',
-  styleUrls: ['./component-editor-page.component.css']
+    selector: 'tots-component-editor-page',
+    templateUrl: './component-editor-page.component.html',
+    styleUrls: ['./component-editor-page.component.css'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class TotsComponentEditorPageComponent implements OnInit {
 

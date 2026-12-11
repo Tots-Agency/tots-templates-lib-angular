@@ -1,12 +1,12 @@
 {
   "name": "@tots/templates-editor",
-  "version": "15.0.2",
+  "version": "22.0.0",
   "peerDependencies": {
-    "@angular/common": "^15.1.0",
-    "@angular/core": "^15.1.0",
-    "@tots/templates-core": "^15.0.0",
-    "@tots/ngx-monaco-editor-v2": "^15.0.0",
-    "monaco-editor": "^0.34.1"
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0",
+    "@tots/templates-core": "^22.0.0",
+    "ngx-monaco-editor-v2": "^22.0.0",
+    "monaco-editor": ">=0.56.0 <0.59.0"
   },
   "dependencies": {
     "tslib": "^2.3.0"

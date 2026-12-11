@@ -9,7 +9,7 @@ import { MatIconModule } from "@angular/material/icon";
 import { MatButtonModule } from "@angular/material/button";
 
 /** Others libraries */
-import { MonacoEditorModule } from '@tots/ngx-monaco-editor-v2';
+import { MonacoEditorModule } from 'ngx-monaco-editor-v2';
 
 /** Tots Libraries */
 import { TotsTemplatesCoreModule } from '@tots/templates-core';
